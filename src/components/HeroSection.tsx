@@ -76,7 +76,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.08, ease: "easeOut" }}
-              className="font-serif text-[44px] sm:text-[56px] xl:text-[64px] font-semibold leading-[1.06] tracking-[-0.015em] text-[#191919]"
+              className="font-serif text-[36px] sm:text-[56px] xl:text-[64px] font-semibold leading-[1.06] tracking-[-0.015em] text-[#191919]"
             >
               Your Journey Begins
               <br />

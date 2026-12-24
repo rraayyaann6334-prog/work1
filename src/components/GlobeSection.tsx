@@ -520,7 +520,7 @@ export default function GlobeSection() {
           <div className="lg:col-span-7 flex items-center justify-center">
             <div
               ref={mountRef}
-              className="flex h-[380px] w-[350px] sm:h-[550px] sm:w-[510px] items-center justify-center"
+              className="flex w-full max-w-[320px] sm:max-w-[510px] aspect-[1/1.06] items-center justify-center overflow-hidden"
               aria-label="Interactive 3D vintage desktop globe with lower half brass support"
             />
           </div>
