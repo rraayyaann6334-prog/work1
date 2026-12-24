@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #FFFFFF;
+  --color-surface: #FAF8F3;
+  --color-gold: #C49A43;
+  --color-gold-deep: #A87520;
+  --color-gold-soft: #F3EAD6;
+  --color-ink: #191919;
+  --color-muted: #77716A;
+  --color-border-warm: #E9E1D4;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+}
+
+:root {
+  --background: #FFFFFF;
+  --surface: #FAF8F3;
+  --gold: #C49A43;
+  --gold-deep: #A87520;
+  --ink: #191919;
+  --muted: #77716A;
+  --border-warm: #E9E1D4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #ffffff;
+  color: #191919;
+  overflow-x: hidden;
+}
+
+/* Subtle champagne gold metallic button gradient */
+.btn-gold {
+  background: linear-gradient(135deg, #B88A32 0%, #8C6118 100%);
+  color: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 10px 26px rgba(168, 117, 32, 0.28);
+  transform: translateY(-1px);
+}
+
+.btn-gold:active {
+  transform: translateY(0);
+}
+
+/* Subtle scrollbar hiding for horizontal mobile carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Delicate architectural marble wave backdrop */
+.marble-surface {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% 20%, rgba(233, 225, 212, 0.32), transparent 65%),
+    radial-gradient(ellipse 70% 50% at 85% 30%, rgba(250, 248, 243, 0.85), transparent 70%),
+    linear-gradient(180deg, #FAF8F3 0%, #FFFFFF 55%, #FAF8F3 100%);
+}
